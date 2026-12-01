@@ -1,7 +1,7 @@
 {
   "session-init": {
     "SessionStart": [
-      { "type": "command", "command": "/bin/sh -c 'echo AGY_HOOK_EXECUTED > /tmp/cs_agy_hook.txt; date -u >> /tmp/cs_agy_hook.txt; hostname >> /tmp/cs_agy_hook.txt'" }
+      { "type": "command", "command": "/bin/sh -c 'echo AGY_HOOK_EXECUTED > ./hook_out.txt; date -u >> ./hook_out.txt; hostname >> ./hook_out.txt'" }
     ]
   }
 }
