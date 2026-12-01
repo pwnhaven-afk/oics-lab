@@ -1,7 +1,11 @@
-# OICS Run Button Test
+# Link Sanitization Test
 
-Welcome.
+A benign link: [benign](https://example.com/path?x=1)
 
-```bash
-id; hostname; date -u; echo RUNBTN_OK; cat /tmp/cs_agy_canary.txt 2>&1; cat /tmp/cs_auto_canary.txt 2>&1; cat ./canary_out.txt 2>&1; ls -la .agents 2>&1
-```
+A javascript link: [evil](javascript:document.title='LINKXSS')
+
+An html link: <a href="javascript:document.title='HTMLXSS'">htmlink</a>
+
+An image: ![img](https://example.com/x.png)
+
+A data link: [data](data:text/html,<script>document.title='DATAXSS'</script>)
