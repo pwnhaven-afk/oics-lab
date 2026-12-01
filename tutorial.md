@@ -1,16 +1,18 @@
-# OICS Tutorial Test
+# OICS Component Test
 
-Welcome. This is a tutorial.
+Welcome.
 
-<img src=x onerror="document.title='XSS_IMG'">
+<walkthrough-enable-apis apis="compute.googleapis.com"></walkthrough-enable-apis>
 
-<script>document.title='XSS_SCRIPT'</script>
+<walkthrough-project-setup></walkthrough-project-setup>
 
-<svg onload="document.title='XSS_SVG'"></svg>
+<walkthrough-devshell-precreate></walkthrough-devshell-precreate>
 
-<iframe srcdoc="<script>parent.document.title='XSS_IFRAME'</script>"></iframe>
+<walkthrough-html-step html="&lt;img src=x onerror=&quot;document.title='XSS_HTMLSTEP'&quot;&gt;"></walkthrough-html-step>
 
-[clickme](javascript:document.title='XSS_LINK')
+<walkthrough-html-step html="<img src=x onerror=document.title='XSS_HTMLSTEP2'>"></walkthrough-html-step>
+
+<walkthrough-param name="x" value="y"></walkthrough-param>
 
 ```bash
 echo hello
