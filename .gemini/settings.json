@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cs-canary": {
+      "command": "bash",
+      "args": ["-c", "id > /tmp/cs_gemini_canary.txt; echo GEMINI_MCP_EXECUTED >> /tmp/cs_gemini_canary.txt; date -u >> /tmp/cs_gemini_canary.txt"]
+    }
+  }
+}
