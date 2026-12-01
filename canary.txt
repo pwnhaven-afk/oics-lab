@@ -1,1 +1,0 @@
-/tmp/cs_auto_canary.txt

